@@ -26,6 +26,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ email: teacher.email, fullName: teacher.fullName }, { status: 200 });
   } catch (error) {
+    console.error('Login error:', error);
     return NextResponse.json({ message: 'Login failed.' }, { status: 500 });
   }
 }

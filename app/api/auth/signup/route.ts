@@ -30,6 +30,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ message: 'Teacher account created.' }, { status: 201 });
   } catch (error) {
+    console.error('Signup error:', error);
     return NextResponse.json({ message: 'Error creating account.' }, { status: 500 });
   }
 }

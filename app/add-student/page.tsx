@@ -705,6 +705,7 @@ export default function AddStudentPage() {
                     </div>
                   </div>
                 </div>
+                
               </div>
             </div>
           </aside>

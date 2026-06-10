@@ -10,7 +10,7 @@ export async function GET() {
       .sort({ createdAt: -1 })
       .limit(50)
       .toArray();
-
+    console.log(studentList)
     const formattedStudents = studentList.map((student) => ({
       ...student,
       _id: student._id.toString(),
